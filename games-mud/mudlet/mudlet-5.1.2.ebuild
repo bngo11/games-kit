@@ -6,7 +6,7 @@ inherit cmake git-r3
 
 DESCRIPTION="⚔️ A cross-platform, open source, and super fast MUD client with scripting in Lua"
 HOMEPAGE="https://www.mudlet.org https://github.com/Mudlet/Mudlet"
-SRC_URI="https://github.com/Mudlet/Mudlet/tarball/c7cb4f6e0329abe61bf66e1d1fec41ac2e8bd791 -> Mudlet-5.1.1-c7cb4f6.tar.gz"
+SRC_URI="https://github.com/Mudlet/Mudlet/tarball/f1ea3859175d4600d69c5ad427dbf420c1515e71 -> Mudlet-5.1.2-f1ea385.tar.gz"
 
 LICENSE="GPL-2.0"
 SLOT="0"
