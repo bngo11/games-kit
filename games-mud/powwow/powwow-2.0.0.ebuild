@@ -5,7 +5,7 @@ inherit autotools eutils
 
 DESCRIPTION="PowWow Console MUD Client"
 HOMEPAGE="https://www.hoopajoo.net/projects/powwow.html"
-SRC_URI="https://github.com/MUME/powwow/tarball/57cc8e95ac7f96ff6eae17b46edc60b01f2d0e0a -> powwow-1.2.23-57cc8e9.tar.gz"
+SRC_URI="https://github.com/MUME/powwow/tarball/c26d813b9402ecb91fd8a2dd5cc87ffbd8941a4f -> powwow-2.0.0-c26d813.tar.gz"
 
 LICENSE="GPL-2"
 SLOT="0"
@@ -19,7 +19,7 @@ PATCHES=(
 	"${FILESDIR}"/"${PN}-1.2.22-linking.patch"
 )
 
-S="${WORKDIR}/MUME-powwow-57cc8e9"
+S="${WORKDIR}/MUME-powwow-c26d813"
 
 src_prepare() {
 	default
